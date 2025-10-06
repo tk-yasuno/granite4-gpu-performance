@@ -1,0 +1,30 @@
+# Granite 4.0 GPU Performance Optimization Dependencies
+# Optimized for Windows 11 + NVIDIA GPU + Ollama environment
+
+# Core HTTP communication for Ollama API
+requests>=2.31.0              # Essential for Ollama API calls
+urllib3>=2.0.0                # URL processing and HTTP utilities
+
+# System monitoring and resource tracking
+psutil>=5.9.0                 # CPU, memory, and process monitoring
+
+# Data processing and analysis
+pandas>=2.0.0                 # CSV data manipulation and analysis
+
+# Visualization and chart generation
+matplotlib>=3.7.0             # Performance chart generation
+seaborn>=0.12.0               # Statistical visualization enhancement
+
+# Development and testing utilities
+pytest>=7.4.0                # Unit testing framework
+black>=23.0.0                 # Code formatting
+flake8>=6.0.0                 # Code quality checking
+
+# Optional: Enhanced functionality
+# numpy>=1.24.0               # Numerical computing (auto-installed with pandas)
+# pillow>=10.0.0              # Image processing (auto-installed with matplotlib)
+
+# Windows-specific optimizations
+# - No nvidia-ml-py3 (use nvidia-smi subprocess instead)
+# - No GPUtil (compatibility issues on Windows)
+# - DejaVu Sans font for matplotlib (Windows-friendly)

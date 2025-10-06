@@ -1,0 +1,5 @@
+﻿timestamp,test_id,prompt,latency_ms,tokens,tokens_per_sec,gpu_max_mb,cpu_max_pct
+1759752683,technical,Explain transformer architecture in two sentences.,8547,56,6.55,0,41.7
+1759752695,code,Write a Python function that scrapes titles from example.com using requests and BeautifulSoup.,11640,42,3.61,0,34.3
+1759752720,problem,Suggest an approach to clean missing values in a time series for forecasting.,25762,222,8.62,0,35.8
+1759752730,debug,Fix the error: TypeError: can only concatenate str (not 'int') to str in given code: x = 'a' + 1,9824,48,4.89,0,43.7
